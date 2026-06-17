@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rest Countries App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="navbar-brand">
+        <span>World Explorer</span>
+    </div>
+    <div class="theme-toggle">
+        <span>Dark mode</span>
+    </div>
+</nav>
+
+<div class="page-wrapper">
+    <div class="page-header">
+        <h1>Explore the world</h1>
+        <p>Discover information about countries around the globe.</p>
+    </div>
+
+    <div class="page-filter">
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search for a country...">
+        </div>
+        <div class="filter-box">
+            <select id="region-filter">
+                <option value="">Filter by region</option>
+                <option value="africa">Africa</option>
+                <option value="americas">Americas</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="oceania">Oceania</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="countries" class="countries-container">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
